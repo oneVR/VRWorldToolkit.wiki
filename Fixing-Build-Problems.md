@@ -18,6 +18,7 @@ This page will teach you through the steps of figuring out why the changes you'v
 
 ***
 
+## Fixing the Problem
 ![Console after setting it up](https://user-images.githubusercontent.com/4764355/104976140-2eb6cb80-5a05-11eb-878d-7a2efd0f8b03.png)
 
 1. While working with SDK2, you will see "Trigger on *x* was not initialized in time!" in your Console. These do not matter and normally happen with the SDK.
