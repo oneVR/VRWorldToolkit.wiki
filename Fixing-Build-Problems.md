@@ -1,6 +1,15 @@
 This page will teach you through the steps of figuring out why the changes you've made to your VRChat world might not be appearing after building or why you are getting "Last built VRChat Scene could not be found. Please Test/Compile Full Scene (Slow)." when trying to build.
 
-## Setting up your console for general debugging
+- [Setting up Your Console for General Debugging](#setting-up-your-console-for-general-debugging)
+  * [Locating the Console](#locating-the-console)
+  * [Using the Console](#using-the-console)
+- [Fixing the Problem](#fixing-the-problem)
+- [Known Problem Assets](#known-problem-assets)
+  * [AllSky Free - 10 Sky / Skybox Set](#allsky-free---10-sky--skybox-set)
+  * [Simple Light Probe Placer](#simple-light-probe-placer)
+  * [Coconut Palm Tree Pack](#coconut-palm-tree-pack)
+
+## Setting up Your Console for General Debugging
 
 ### Locating the Console
 ![Locating the console](https://user-images.githubusercontent.com/4764355/104971926-f3ae9b00-59f8-11eb-874f-5695a505f8cc.png)
@@ -35,3 +44,25 @@ If the problem is a script inside the SDK:
 *  Follow the up to date instructions to reimport the SDK you are using from [https://docs.vrchat.com/docs/updating-the-sdk](https://docs.vrchat.com/docs/updating-the-sdk)
 
 If the problem persists after these steps *ask for help!* Post a proper screenshot of your errors to make the life of the person helping you easier.
+
+***
+
+## Known Problem Assets
+
+### [AllSky Free - 10 Sky / Skybox Set](https://assetstore.unity.com/packages/2d/textures-materials/sky/allsky-free-10-sky-skybox-set-146014)
+
+Error `Assets\AllSkyFree\AllSkyFree_Menu.cs(10,4): error CS0246: The type or namespace name 'MenuItem' could not be found (are you missing a using directive or an assembly reference?)`
+
+Includes a script that causes build errors delete `Assets/AllSkyFree/AllSkyFree_Menu.cs` to fix the issue.
+
+### [Simple Light Probe Placer](https://assetstore.unity.com/packages/tools/simple-light-probe-placer-58290)
+
+Error: `Assets\SimpleLightProbePlacer\Scripts\LightProbeGroupControl.cs(34,13): error CS0200: Property or indexer 'LightProbeGroup.probePositions' cannot be assigned to -- it is read only`
+
+The asset is not compatible with Unity 2018 and above either apply the patch as described [here](https://github.com/AlexanderVorobyov/simple-light-probe-placer/issues/1) or remove the asset after setting up your light probes.
+
+### [Coconut Palm Tree Pack](https://assetstore.unity.com/packages/3d/vegetation/trees/coconut-palm-tree-pack-7888)
+
+Error: `Cannot mark assets and scenes in one AssetBundle. AssetBundle name is "coconut_palm_tree".`
+
+The asset contains a Scene file that has an assetBundleName set in its meta file causing it to always get included in builds causing builds to error out. Either erase it from the meta file or delete the scene: `Assets/Coconut Palm Tree Pack/Coconut Palm Tree Pack.unity`
