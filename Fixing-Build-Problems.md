@@ -23,4 +23,14 @@ This page will teach you through the steps of figuring out why the changes you'v
 1. While working with SDK2, you will see "Trigger on *x* was not initialized in time!" in your Console. These do not matter and normally happen with the SDK.
 2. The Errors you are looking for will be above an Error, "Error building Player because scripts had compiler errors".
 
-Once you've located the errors stopping the new build from happening, you can inspect them better by selecting them and seeing the full message in the window at the bottom.
+Once you've located the errors stopping the new build from happening, you can inspect them better by selecting them and seeing the full message in the window at the bottom. If the errors are caused by 3rd party script not related to the SDK, and you aren't using them, you can delete them.
+
+If you are using the asset with the problem script:
+1. Make sure the asset hasn't been depreciated and is supported on the current Unity version
+2. Update to the latest version of the asset
+3. Report the bug to the asset author so they can fix it
+
+If the problem is a script inside the SDK:
+*  Follow the up to date instructions to reimport the SDK you are using from [https://docs.vrchat.com/docs/updating-the-sdk](https://docs.vrchat.com/docs/updating-the-sdk)
+
+If the problem persists after these steps *ask for help!* Post a proper screenshot of your errors to make the life of the person helping you easier.
