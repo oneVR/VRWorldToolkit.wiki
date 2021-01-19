@@ -31,7 +31,7 @@ This page will teach you through the steps of figuring out why the changes you'v
 ![Console after setting it up](https://user-images.githubusercontent.com/4764355/104976140-2eb6cb80-5a05-11eb-878d-7a2efd0f8b03.png)
 
 1. While working with SDK2, you will see "Trigger on *x* was not initialized in time!" in your Console. These do not matter and normally happen with the SDK.
-2. The Errors you are looking for will be above an Error, "Error building Player because scripts had compiler errors".
+2. The Errors you are looking for will usually be above an Error, "Error building Player because scripts had compiler errors".
 
 Once you've located the errors stopping the new build from happening, you can inspect them better by selecting them and seeing the full message in the window at the bottom. If the errors are caused by 3rd party script not related to the SDK, and you aren't using them, you can delete them.
 
@@ -65,4 +65,4 @@ The asset is not compatible with Unity 2018 and above either apply the patch as 
 
 Error: `Cannot mark assets and scenes in one AssetBundle. AssetBundle name is "coconut_palm_tree".`
 
-The asset contains a Scene file that has an assetBundleName set in its meta file causing it to always get included in builds causing builds to error out. Either erase it from the meta file or delete the scene: `Assets/Coconut Palm Tree Pack/Coconut Palm Tree Pack.unity`
+The asset contains a Scene file with an asset bundle name set in its meta file, causing it always to get included in builds causing builds to error out. Either erase it from the meta file or delete the scene: `Assets/Coconut Palm Tree Pack/Coconut Palm Tree Pack.unity`
