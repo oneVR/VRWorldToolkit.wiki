@@ -23,7 +23,7 @@ This page will teach you through the steps of figuring out why the changes you'v
 
 1. Ensure Error Pause is disabled and enable Collapse to have fewer logs to go through.
 2. The logs you are looking for usually will be red Errors. Yellow Warnings will not matter in almost every case.
-3. You can disable showing Messages and Warnings from showing and just having Errors enabled to find what you are looking for quickly.
+3. You can disable showing Messages and Warnings and just having Errors enabled to find what you are looking for quickly.
 
 ***
 
