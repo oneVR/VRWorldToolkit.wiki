@@ -23,11 +23,14 @@ This page will teach you through the steps of figuring out why the changes you'v
 
 1. Ensure Error Pause is disabled and enable Collapse to have fewer logs to go through.
 2. The logs you are looking for usually will be red Errors. Yellow Warnings will not matter in almost every case.
-3. You can disable showing Messages and Warnings and just having Errors enabled to find what you are looking for quickly.
+3. You can disable showing Messages and Warnings and just having Errors enabled to quickly find what you are looking for.
 
 ***
 
 ## Fixing the Problem
+
+Start by clearing the console once and building again after making sure the build errors are visible in the console.
+
 ![Console after setting it up](https://user-images.githubusercontent.com/4764355/104976140-2eb6cb80-5a05-11eb-878d-7a2efd0f8b03.png)
 
 1. While working with SDK2, you will see "Trigger on *x* was not initialized in time!" in your Console. These do not matter and normally happen with the SDK.
@@ -51,7 +54,7 @@ If the problem persists after these steps *ask for help!* Post a proper screensh
 
 ### [AllSky Free - 10 Sky / Skybox Set](https://assetstore.unity.com/packages/2d/textures-materials/sky/allsky-free-10-sky-skybox-set-146014)
 
-Error `Assets\AllSkyFree\AllSkyFree_Menu.cs(10,4): error CS0246: The type or namespace name 'MenuItem' could not be found (are you missing a using directive or an assembly reference?)`
+Error: `Assets\AllSkyFree\AllSkyFree_Menu.cs(10,4): error CS0246: The type or namespace name 'MenuItem' could not be found (are you missing a using directive or an assembly reference?)`
 
 Includes a script that causes build errors delete `Assets/AllSkyFree/AllSkyFree_Menu.cs` to fix the issue.
 
