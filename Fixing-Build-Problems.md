@@ -54,7 +54,7 @@ If the problem persists after these steps *ask for help!* Post a proper screensh
 
 ## Rare Problems
 
-Problems where the usual steps won't fully work.
+Problems where the cause of the problem isn't always clear.
 
 ### No AssetBundle has been set for this build.
 
