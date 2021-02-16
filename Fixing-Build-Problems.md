@@ -54,6 +54,8 @@ If the problem persists after these steps *ask for help!* Post a proper screensh
 
 ## Rare Problems
 
+Problems where the usual steps won't fully work.
+
 ### No AssetBundle has been set for this build.
 
 Warning: `No AssetBundle has been set for this build.`
@@ -63,6 +65,8 @@ Unity can't include the current scene in the build. One example cause for this i
 ***
 
 ## Known Problem Assets
+
+List of assets known to cause problems with solutions for each case included.
 
 ### [AllSky Free - 10 Sky / Skybox Set](https://assetstore.unity.com/packages/2d/textures-materials/sky/allsky-free-10-sky-skybox-set-146014)
 
