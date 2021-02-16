@@ -4,6 +4,8 @@ This page will teach you through the steps of figuring out why the changes you'v
   * [Locating the Console](#locating-the-console)
   * [Using the Console](#using-the-console)
 - [Fixing the Problem](#fixing-the-problem)
+- [Rare Problems](#rare-problems)
+  * [No AssetBundle has been set for this build.](#no-assetbundle-has-been-set-for-this-build)
 - [Known Problem Assets](#known-problem-assets)
   * [AllSky Free - 10 Sky / Skybox Set](#allsky-free---10-sky--skybox-set)
   * [Simple Light Probe Placer](#simple-light-probe-placer)
@@ -22,8 +24,8 @@ This page will teach you through the steps of figuring out why the changes you'v
 ![The Console](https://user-images.githubusercontent.com/4764355/104974316-30ca5b80-5a00-11eb-974b-68bc494f16c6.png)
 
 1. Ensure Error Pause is disabled and enable Collapse to have fewer logs to go through.
-2. The logs you are looking for usually will be red Errors. Yellow Warnings will not matter in almost every case.
-3. You can disable showing Messages and Warnings and just having Errors enabled to quickly find what you are looking for.
+2. The logs you are looking for usually will be red Errors. Yellow Warnings will not matter in almost every case except for things listed below [Rare Problems](#rare-problems).
+3. You can disable showing Messages and Warnings and only have Errors enabled to find what you are looking for quickly.
 
 ***
 
@@ -47,6 +49,16 @@ If the problem is a script inside the SDK:
 *  Follow the up to date instructions to reimport the SDK you are using from [https://docs.vrchat.com/docs/updating-the-sdk](https://docs.vrchat.com/docs/updating-the-sdk)
 
 If the problem persists after these steps *ask for help!* Post a proper screenshot of your errors to make the life of the person helping you easier.
+
+***
+
+## Rare Problems
+
+### No AssetBundle has been set for this build.
+
+Warning: `No AssetBundle has been set for this build.`
+
+Unity can't include the current scene in the build. One example cause for this is when you have your scene file outside of the Assets folder.
 
 ***
 
