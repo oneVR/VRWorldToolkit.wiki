@@ -1,4 +1,4 @@
-This page will teach you through the steps of figuring out why the changes you've made to your VRChat world might not be appearing after building or why you are getting "Last built VRChat Scene could not be found. Please Test/Compile Full Scene (Slow)." when trying to build.
+This page will guide you through the steps of figuring out why the changes you've made to your VRChat world might not be appearing after building or why you are getting "Last built VRChat Scene could not be found. Please Test/Compile Full Scene (Slow)." when trying to build.
 
 - [Setting up Your Console for General Debugging](#setting-up-your-console-for-general-debugging)
   * [Locating the Console](#locating-the-console)
